@@ -1,0 +1,193 @@
+/* Center the entire page content */
+body {
+  font-family: 'Poppins', sans-serif; /* Modern font */
+  margin: 0;
+  padding: 20px;
+  background: linear-gradient(120deg, #f6d365, #fda085); /* Gradient background */
+  color: #333;
+  line-height: 1.6;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #222;
+  margin-top: 1px;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+/* Subtext */
+p {
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+  color: #444;
+}
+
+/* Section Headings */
+h2 {
+  color: #333;
+  font-size: 1.8rem;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+/* Icon Styling */
+h2 span, p span {
+  color: #ffa726; /* Bright orange for icons */
+  font-size: 1.5rem;
+  margin-right: 5px;
+}
+
+/* Link Styling */
+a {
+  color: #fff;
+  text-decoration: none;
+  background: #ff6f61;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+
+a:hover {
+  background: #ff3d3d; /* Darker hover effect */
+  text-decoration: underline;
+}
+
+
+/* Level Selection Section */
+.level-selection {
+  display: flex;
+  flex-wrap: wrap; /* Allow blocks to wrap on smaller screens */
+  gap: 20px; /* Space between blocks */
+  justify-content: center; /* Center the blocks horizontally */
+}
+
+.level-block {
+  flex: 1 1 30%; /* Each block takes up about 30% of the row */
+  max-width: none; /* Optional: Limit the block size */
+  text-align: center; /* Center-align text and images inside each block */
+}
+
+.level-block p {
+  margin-bottom: 10px; /* Space between the paragraph and the image */
+  text-align: left;
+}
+
+.level-block img {
+
+  width: auto; /* Increase the width of the image */
+  /*max-width: 250px; /* Optional: Set a maximum width for better control */
+  height: 300px; /* Maintain aspect ratio */
+  border: 2px solid black;
+  border-radius: 10px;
+  margin-bottom: 10px; /* Space below the image */
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth animation */
+  display: block;
+
+
+}
+
+/* Hover Effect */
+.level-block img:hover {
+  transform: scale(1.1); /* Slightly zoom in */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5); /* Add a shadow */
+  cursor: pointer; /* Change cursor to pointer */
+}
+
+/* Override link styling for image links inside .level-block */
+.level-block a {
+  background: none;
+  color: inherit; /* Inherit text color from the parent */
+  text-decoration: none; /* Remove underline or other text decoration */
+  padding: 0; /* Remove padding */
+  border: none; /* Remove any border or background applied to the link */
+  font-size: inherit; /* Reset font size */
+  font-weight: normal; /* Reset font weight */
+}
+
+
+/* Paragraph */
+.level-selection p {
+  font-size: 18px; /* Adjust font size for the text */
+  margin-bottom: 10px; /* Space below the paragraph */
+}
+
+
+
+/* Container for images */
+.image-container {
+  display: flex; /* Arrange images side by side */
+  justify-content: center; /* Center them horizontally */
+  align-items: flex-start; /* Align labels and images vertically */
+  gap: 40px; /* Space between images */
+  flex-wrap: wrap; /* Ensure responsiveness for smaller screens */;
+
+}
+
+/* Each image box */
+.image-box {
+  flex: 1; /* Allow the box to grow and fill space */
+  max-width: 600px; /* Limit maximum size for each box */
+  text-align: center;
+  display: block;
+  image-rendering: auto; /* Default image rendering */
+}
+
+.image-box div {
+  margin-bottom: 0px;
+}
+
+.image-box img {
+
+  max-height: 70vh; /* Ensures they fit within the viewport */
+  max-width: 100%; /* Ensures they do not exceed their container's width */
+  min-height: 100px; /* Prevent extreme scaling */
+  object-fit: contain;
+}
+
+/* Labels for images */
+.image-label {
+  font-size: 16px; /* Adjust font size */
+  margin-bottom: 10px; /* Space below the label */
+  min-height: 50px; /* Ensure consistent label height */
+  line-height: 1.2; /* Control label spacing */
+}
+
+/* Images */
+.play-image {
+  max-width: 600px; /* Limit image size for large screens */
+  height: auto; /* Maintain aspect ratio */
+  border: 2px solid #ccc; /* Optional: Add a border */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Optional shadow for style */
+  display: block;
+  margin: 0 auto; /* Center the image */
+}
+
+/* Mobile Layout (Stack Images) */
+@media (max-width: 768px) {
+  .image-container {
+      flex-direction: column; /* Stack items vertically */
+      align-items: center; /* Center items */
+      gap: 20px; /* Space between stacked items */
+  }
+
+  .image-box {
+      width: 100%; /* Full width on mobile */
+      max-width: 300px; /* Limit image size */
+  }
+  .level-block {
+    flex: 1 1 100%; /* Make each block take up full width */
+  }
+  
+}
+
+/* Status Message */
+#status-message {
+  margin-top: 20px;
+  font-size: 18px;
+  color: green;
+}

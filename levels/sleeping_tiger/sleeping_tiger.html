@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find the Differences</title>
+    <link rel="stylesheet" href="../../styles.css">
+
+</head>
+<body>
+    <h1>Sleeping Tiger</h1>
+    <div class="image-container">
+        <!-- Left Image -->
+        <div class="image-box">
+            <div class="image-label">Original</div>
+            <img src="tiger_original.webp" alt="Sleeping Tiger Original" class="play-image" id="original-image">
+        </div>
+    
+        <!-- Right Image -->
+        <div class="image-box">
+            <div class="image-label">Spot the Differences!</div>
+            <img src="tiger_difference.webp" alt="Spot the Differences" class="play-image" id="difference-image">
+        </div>
+    </div>
+
+
+    <!-- Status Message -->
+    <p id="status-message"></p>
+    <p style="font-weight: bold; margin-top: 50px;"><a href="../../level_select.html">More Levels✨</a> </p>
+
+    <div id="game-container" data-session="sleeping_tiger">
+    </div>
+    
+    <!-- Include the external script -->
+    <script src="../../script.js"></script>
+
+
+</body>
+</html>
